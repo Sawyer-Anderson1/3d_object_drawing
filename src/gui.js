@@ -33,6 +33,10 @@ export function createGui({ sceneManager }) {
     .name('UV checker')
     .onChange((v) => sceneManager.setShowChecker(v));
 
+  sceneFolder
+    .add({ clear: () => sceneManager.clearPaint() }, 'clear')
+    .name('Clear paint');
+
   // --- Brush -------------------------------------------------------------
   const brushFolder = gui.addFolder('Brush');
 
