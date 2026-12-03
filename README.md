@@ -1,6 +1,6 @@
 # 3D Paint
 
-CS 4361.002 - Group 4 (Sawyer Anderson, Rinin Abraham, James Barnes)
+CS 4361.002 - Group 4 (Sawyer Anderson, James Barnes)
 
 A Three.js application for painting directly on 3D objects.
 
